@@ -1,2 +1,3 @@
 # archana_website
 Class 10th science chapters ..........
+having diagrams and flowchart
