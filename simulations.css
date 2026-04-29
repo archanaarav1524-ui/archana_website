@@ -1,0 +1,160 @@
+/* ─── SIMULATIONS CSS ─────────────────────────────── */
+.simulator-container {
+  margin: 2rem 0;
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.sim-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.sim-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sim-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.sim-visual {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  background: var(--surface2);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.sim-controls {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 100%;
+}
+
+.sim-btn {
+  background: var(--surface);
+  border: 1px solid var(--purple);
+  color: var(--text);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.sim-btn:hover {
+  background: var(--purple);
+  color: #fff;
+}
+
+.sim-btn.active {
+  background: var(--purple);
+  color: #fff;
+  box-shadow: 0 0 10px rgba(139,92,246,0.5);
+}
+
+/* Animations */
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.05); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.05); }
+}
+
+.heart-beating {
+  animation: beat 0.83s infinite; /* 72 BPM = 0.83s */
+  transform-origin: center;
+}
+
+@keyframes breathe {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.lung-breathing {
+  animation: breathe 3s ease-in-out infinite;
+  transform-origin: center top;
+}
+
+.diaphragm-moving {
+  animation: diaphragm 3s ease-in-out infinite;
+}
+
+@keyframes diaphragm {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(10px); }
+}
+
+.bolus {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #10b981;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #10b981;
+  opacity: 0;
+  pointer-events: none;
+}
+
+@keyframes digest {
+  0% { transform: translate(200px, 65px); opacity: 1; }
+  20% { transform: translate(200px, 130px); opacity: 1; }
+  40% { transform: translate(195, 150px); opacity: 1; background: #f59e0b; box-shadow: 0 0 8px #f59e0b;}
+  60% { transform: translate(175px, 230px); opacity: 1; background: #8b5cf6; box-shadow: 0 0 8px #8b5cf6;}
+  80% { transform: translate(205px, 380px); opacity: 1; background: #8b5cf6; }
+  90% { transform: translate(185px, 460px); opacity: 1; background: #ef4444; }
+  100% { transform: translate(185px, 480px); opacity: 0; }
+}
+
+.bolus.animating {
+  animation: digest 5s forwards linear;
+}
+
+/* Chemical Reaction Sim */
+.flask-liquid {
+  transition: fill 2s ease;
+}
+
+.precipitate {
+  opacity: 0;
+  transition: opacity 2s ease 1s;
+}
+
+.pouring-liquid {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+}
+
+.pouring-liquid.animating {
+  animation: pour 2s forwards;
+}
+
+@keyframes pour {
+  0% { stroke-dashoffset: 100; }
+  50% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -100; }
+}

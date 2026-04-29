@@ -1,0 +1,37 @@
+/* ─── DIAGRAM & FLOWCHART STYLES ─────────────────────────────── */
+.diagram-section { margin: 2rem 0; }
+.diagram-tabs { display:flex; gap:0.5rem; flex-wrap:wrap; margin-bottom:1rem; }
+.dtab { background:var(--bg3); border:1px solid var(--border); padding:8px 16px; border-radius:50px; font-size:0.82rem; font-weight:500; cursor:pointer; color:var(--text-muted); transition:all 0.2s; }
+.dtab:hover,.dtab.active { background:var(--purple); border-color:var(--purple); color:#fff; }
+.diagram-panel { background:var(--bg3); border:1px solid var(--border); border-radius:var(--radius); padding:1.5rem; overflow-x:auto; }
+.diagram-panel svg { max-width:100%; height:auto; display:block; margin:0 auto; }
+.diagram-caption { text-align:center; font-size:0.8rem; color:var(--text-muted); margin-top:0.75rem; font-style:italic; }
+
+/* FLOWCHART */
+.flowchart { display:flex; flex-direction:column; align-items:center; gap:0; }
+.flow-node { background:var(--surface2); border:1.5px solid var(--border); border-radius:12px; padding:12px 20px; text-align:center; font-size:0.88rem; font-weight:500; min-width:200px; max-width:320px; width:100%; transition:all 0.2s; }
+.flow-node:hover { border-color:var(--purple); background:rgba(139,92,246,0.1); }
+.flow-node.green { border-color:rgba(16,185,129,0.4); background:rgba(16,185,129,0.08); }
+.flow-node.blue  { border-color:rgba(59,130,246,0.4); background:rgba(59,130,246,0.08); }
+.flow-node.gold  { border-color:rgba(245,158,11,0.4); background:rgba(245,158,11,0.08); }
+.flow-node.red   { border-color:rgba(239,68,68,0.4); background:rgba(239,68,68,0.08); }
+.flow-node.cyan  { border-color:rgba(6,182,212,0.4); background:rgba(6,182,212,0.08); }
+.flow-node.start,.flow-node.end { border-radius:50px; font-weight:700; font-size:0.9rem; }
+.flow-node.start { background:linear-gradient(135deg,var(--purple),var(--blue)); border:none; color:#fff; }
+.flow-node.end   { background:linear-gradient(135deg,var(--green),var(--cyan)); border:none; color:#fff; }
+.flow-arrow { font-size:1.4rem; color:var(--text-muted); line-height:1; padding:4px 0; }
+.flow-branch { display:flex; gap:1.5rem; align-items:flex-start; justify-content:center; width:100%; }
+.flow-branch-col { display:flex; flex-direction:column; align-items:center; gap:0; flex:1; }
+.flow-label { font-size:0.72rem; color:var(--text-muted); margin:4px 0; font-style:italic; }
+
+/* ACTIVITY BOX */
+.activity-box { background:var(--bg3); border:1.5px solid rgba(139,92,246,0.3); border-radius:16px; padding:1.5rem; margin:1.5rem 0; }
+.activity-header { display:flex; align-items:center; gap:10px; margin-bottom:1rem; }
+.activity-badge { background:linear-gradient(135deg,var(--purple),var(--blue)); color:#fff; padding:4px 12px; border-radius:20px; font-size:0.75rem; font-weight:700; letter-spacing:0.5px; }
+.activity-title { font-family:'Space Grotesk',sans-serif; font-weight:600; font-size:1rem; }
+.activity-steps { counter-reset: step; list-style:none; padding:0; }
+.activity-steps li { counter-increment: step; padding:8px 0 8px 2.5rem; position:relative; font-size:0.9rem; color:var(--text-muted); border-bottom:1px solid var(--border); }
+.activity-steps li:last-child { border-bottom:none; }
+.activity-steps li::before { content:counter(step); position:absolute; left:0; top:8px; width:22px; height:22px; background:var(--purple); color:#fff; border-radius:50%; font-size:0.72rem; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.activity-result { background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.2); border-radius:8px; padding:10px 14px; margin-top:1rem; font-size:0.88rem; }
+.activity-result strong { color:var(--green); }

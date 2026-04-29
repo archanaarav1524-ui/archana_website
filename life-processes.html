@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Processes – CBSE Class 10 Science | ScienceX</title>
+  <meta name="description" content="Learn Life Processes for CBSE Class 10 Science. Covers Nutrition, Respiration, Transportation, and Excretion with exam tips and PYQs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="simulations.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">⚗️</div>
+        <span class="brand-text">Science<span class="brand-accent">X</span></span>
+        <span class="brand-badge">CBSE 10</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="life-processes.html" class="nav-link active">Life Processes</a>
+        <a href="chemical-reactions.html" class="nav-link">Chemical Reactions</a>
+        <a href="quiz.html" class="nav-link">Practice Quiz</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-1" style="background:var(--green)"></div>
+    <div class="hero-orb hero-orb-2" style="background:var(--cyan)"></div>
+  </div>
+  <div class="chapter-hero">
+    <div class="chapter-hero-badge">🧬 Chapter 6 — Life Processes</div>
+    <h1 class="chapter-page-title">Life Processes</h1>
+    <p class="chapter-page-subtitle">Everything living organisms do to stay alive — Nutrition, Respiration, Transportation & Excretion. CBSE board-oriented with PYQs and exam tips.</p>
+    <div class="topics-nav">
+      <button class="topic-nav-btn active" onclick="scrollTo('nutrition')">🌿 Nutrition</button>
+      <button class="topic-nav-btn" onclick="scrollTo('respiration')">💨 Respiration</button>
+      <button class="topic-nav-btn" onclick="scrollTo('transportation')">❤️ Transportation</button>
+      <button class="topic-nav-btn" onclick="scrollTo('excretion')">🔵 Excretion</button>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <div class="content-area">
+
+    <!-- 1. NUTRITION -->
+    <div class="topic-section" id="nutrition">
+      <div class="topic-header">
+        <div class="topic-number">01</div>
+        <h2 class="topic-title">Nutrition</h2>
+      </div>
+      <div class="topic-body">
+        <div class="definition">
+          <strong>Nutrition:</strong> The process by which organisms obtain and use food for growth, energy, and repair.
+        </div>
+
+        <h4>Types of Nutrition</h4>
+        <ul>
+          <li><strong>Autotrophic Nutrition:</strong> Organisms make their own food using simple substances (e.g., plants, algae).</li>
+          <li><strong>Heterotrophic Nutrition:</strong> Organisms depend on other organisms for food (e.g., animals, fungi).</li>
+        </ul>
+
+        <h4>Photosynthesis (Autotrophic Nutrition)</h4>
+        <p>Green plants use sunlight, water, and CO₂ to produce glucose in the presence of chlorophyll.</p>
+        <span class="formula-display">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</span>
+        <div class="highlight-box green">
+          <div class="highlight-box-title">🌿 Key Conditions for Photosynthesis</div>
+          <ul>
+            <li><strong>Sunlight</strong> — Energy source</li>
+            <li><strong>Chlorophyll</strong> — Green pigment that absorbs light</li>
+            <li><strong>CO₂</strong> — Enters through stomata</li>
+            <li><strong>Water</strong> — Absorbed by roots</li>
+          </ul>
+        </div>
+
+        <h4>Stomata</h4>
+        <p>Tiny pores on leaves that allow gaseous exchange. Guard cells control the opening and closing of stomata.</p>
+
+        <h4>Heterotrophic Nutrition</h4>
+        <ul>
+          <li><strong>Holozoic:</strong> Ingestion, digestion, absorption, assimilation (humans, amoeba)</li>
+          <li><strong>Saprotrophic:</strong> External digestion of dead matter (fungi, bacteria)</li>
+          <li><strong>Parasitic:</strong> Living on/inside another organism (Cuscuta, tapeworm)</li>
+        </ul>
+
+        <h4>Human Digestive System</h4>
+        <p>The alimentary canal processes food step by step:</p>
+        <ol>
+          <li><strong>Mouth:</strong> Salivary amylase breaks starch → maltose</li>
+          <li><strong>Stomach:</strong> HCl + pepsin digests proteins; acidic medium kills bacteria</li>
+          <li><strong>Small Intestine:</strong> Bile (liver), pancreatic juice, and intestinal enzymes complete digestion. Villi absorb nutrients.</li>
+          <li><strong>Large Intestine:</strong> Absorbs water; remaining waste is excreted</li>
+        </ol>
+
+        <h4>Nutrition in Amoeba</h4>
+        <p>Amoeba uses <strong>pseudopodia</strong> to engulf food (phagocytosis). The food is digested in a food vacuole. This is called <strong>holozoic nutrition</strong>.</p>
+
+        <div class="reference-content highlight-box" style="border-color: var(--purple); background: rgba(139,92,246,0.05);">
+          <div class="highlight-box-title">📚 Reference Book Concepts (Advanced)</div>
+          <ul>
+            <li><strong>Dental Caries:</strong> Tooth decay starts when bacteria act on sugars to produce acids that soften the enamel (pH drops below 5.5).</li>
+            <li><strong>Light Reaction (Hill Reaction):</strong> Occurs in the grana of chloroplasts. ATP and NADPH₂ are produced.</li>
+            <li><strong>Dark Reaction (Calvin Cycle):</strong> Occurs in the stroma. CO₂ is reduced to form glucose using ATP and NADPH₂.</li>
+          </ul>
+        </div>
+        
+        <div class="labelled-image">
+          <img src="assets/digestive.png" alt="Digestive System 3D Render" />
+          <div class="label-pin" style="top:25%; left:50%;"><div class="pin-dot"></div><div class="pin-text">Oesophagus</div></div>
+          <div class="label-pin" style="top:40%; left:65%;"><div class="pin-dot"></div><div class="pin-text">Stomach</div></div>
+          <div class="label-pin" style="top:42%; left:35%;"><div class="pin-dot"></div><div class="pin-text">Liver</div></div>
+          <div class="label-pin" style="top:65%; left:50%;"><div class="pin-dot"></div><div class="pin-text">Small Intestine</div></div>
+          <div class="label-pin" style="top:55%; left:70%;"><div class="pin-dot"></div><div class="pin-text">Large Intestine</div></div>
+        </div>
+
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/VwrsL-lCZYo" title="Digestive System Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div id="sim-digestion" class="simulator-container"></div>
+
+        <div class="exam-tip">
+          <div class="exam-tip-label">⭐ Board Exam Tip</div>
+          <p>Always write the photosynthesis equation balanced. Mention both reactants AND products. Label the diagram of the human digestive system with all organs.</p>
+        </div>
+
+        <div class="pyq-box">
+          <div class="pyq-label">📝 Previous Year Question (2023)</div>
+          <p>What are the necessary conditions for photosynthesis? Name the raw materials used. [3 marks]</p>
+        </div>
+        <div class="pyq-box">
+          <div class="pyq-label">📝 Previous Year Question (2022)</div>
+          <p>Explain the role of HCl in the stomach during digestion. [2 marks]</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. RESPIRATION -->
+    <div class="topic-section" id="respiration">
+      <div class="topic-header">
+        <div class="topic-number">02</div>
+        <h2 class="topic-title">Respiration</h2>
+      </div>
+      <div class="topic-body">
+        <div class="definition">
+          <strong>Respiration:</strong> The biochemical process that releases energy from food (glucose) for cellular activities.
+        </div>
+
+        <h4>Types of Respiration</h4>
+
+        <div class="highlight-box green">
+          <div class="highlight-box-title">Aerobic Respiration (With O₂)</div>
+          <span class="formula-display" style="color:var(--green)">C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + Energy (36–38 ATP)</span>
+          <p style="margin:0.5rem 0 0;font-size:0.88rem">Occurs in the <strong>mitochondria</strong>. Produces maximum energy.</p>
+        </div>
+
+        <div class="highlight-box red">
+          <div class="highlight-box-title">Anaerobic Respiration (Without O₂)</div>
+          <p>In <strong>yeast</strong>:</p>
+          <span class="formula-display" style="color:#fca5a5">C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + Energy</span>
+          <p>In <strong>muscles (during exercise)</strong>:</p>
+          <span class="formula-display" style="color:#fca5a5">C₆H₁₂O₆ → 2C₃H₆O₃ (Lactic Acid) + Energy</span>
+          <p style="margin:0.5rem 0 0;font-size:0.88rem">Lactic acid causes muscle cramps after intense exercise.</p>
+        </div>
+
+        <h4>Breathing vs Respiration</h4>
+        <ul>
+          <li><strong>Breathing:</strong> Physical process — inhalation of O₂ and exhalation of CO₂</li>
+          <li><strong>Respiration:</strong> Biochemical process — release of energy from glucose</li>
+        </ul>
+
+        <h4>Human Respiratory System</h4>
+        <ol>
+          <li>Air enters through <strong>nostrils → nasal cavity</strong> (cleaned, warmed)</li>
+          <li>Passes through <strong>larynx (voice box) → trachea (windpipe)</strong></li>
+          <li>Trachea divides into two <strong>bronchi → bronchioles → alveoli</strong></li>
+          <li><strong>Alveoli:</strong> Tiny air sacs with thin walls and rich blood supply — site of gaseous exchange</li>
+        </ol>
+
+        <h4>Respiration in Plants</h4>
+        <p>Plants respire through <strong>stomata</strong> (leaves), <strong>lenticels</strong> (stems), and <strong>root hair cells</strong>.</p>
+
+        <div class="reference-content highlight-box" style="border-color: var(--cyan); background: rgba(6,182,212,0.05);">
+          <div class="highlight-box-title">📚 Reference Book Concepts (Advanced)</div>
+          <ul>
+            <li><strong>ATP Breakdown:</strong> When the terminal phosphate linkage in ATP is broken using water, energy equivalent to <strong>30.5 kJ/mol</strong> is released.</li>
+            <li><strong>Residual Volume:</strong> Even after forceful exhalation, a residual volume of air remains in the lungs so there's sufficient time for oxygen to be absorbed into the blood.</li>
+          </ul>
+        </div>
+
+        <div class="labelled-image">
+          <img src="assets/respiratory.png" alt="Respiratory System 3D Render" />
+          <div class="label-pin" style="top:25%; left:50%;"><div class="pin-dot"></div><div class="pin-text">Trachea (Windpipe)</div></div>
+          <div class="label-pin" style="top:55%; left:30%;"><div class="pin-dot"></div><div class="pin-text">Right Lung</div></div>
+          <div class="label-pin" style="top:55%; left:70%;"><div class="pin-dot"></div><div class="pin-text">Left Lung</div></div>
+          <div class="label-pin" style="top:85%; left:50%;"><div class="pin-dot"></div><div class="pin-text">Diaphragm</div></div>
+        </div>
+
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/8NUxvJS-_0k" title="Respiratory System Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div id="sim-respiration" class="simulator-container"></div>
+
+        <div class="exam-tip">
+          <div class="exam-tip-label">⭐ Board Exam Tip</div>
+          <p>Know the difference between aerobic and anaerobic respiration in a table. The word "mitochondria = powerhouse of cell" often appears in 1-mark questions.</p>
+        </div>
+
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2023)</div>
+          <p>Why do muscles experience fatigue after prolonged physical activity? Explain the role of lactic acid. [3 marks]</p>
+        </div>
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2022)</div>
+          <p>Draw a well-labelled diagram of the human respiratory system. [3 marks]</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. TRANSPORTATION -->
+    <div class="topic-section" id="transportation">
+      <div class="topic-header">
+        <div class="topic-number">03</div>
+        <h2 class="topic-title">Transportation</h2>
+      </div>
+      <div class="topic-body">
+        <div class="definition">
+          <strong>Transportation:</strong> The process of moving nutrients, water, gases, and waste products throughout the body.
+        </div>
+
+        <h4>Human Circulatory System</h4>
+        <p>The heart pumps blood through a closed system of blood vessels.</p>
+        <div class="highlight-box">
+          <div class="highlight-box-title">❤️ Double Circulation in Humans</div>
+          <ul>
+            <li><strong>Pulmonary Circulation:</strong> Right ventricle → Lungs → Left atrium (deoxygenated → oxygenated)</li>
+            <li><strong>Systemic Circulation:</strong> Left ventricle → Body → Right atrium (oxygenated → deoxygenated)</li>
+          </ul>
+        </div>
+
+        <h4>Human Heart Structure</h4>
+        <ul>
+          <li>4 chambers: Right Atrium, Right Ventricle, Left Atrium, Left Ventricle</li>
+          <li><strong>Valves</strong> prevent backflow of blood</li>
+          <li>The wall of the left ventricle is <strong>thicker</strong> (pumps blood to entire body)</li>
+          <li>Normal heart rate: <strong>72 beats/minute</strong></li>
+        </ul>
+
+        <h4>Blood Components</h4>
+        <ul>
+          <li><strong>RBC (Red Blood Cells):</strong> Carry O₂ using haemoglobin</li>
+          <li><strong>WBC (White Blood Cells):</strong> Immune system, fight infections</li>
+          <li><strong>Platelets:</strong> Blood clotting</li>
+          <li><strong>Plasma:</strong> Liquid component; carries nutrients, hormones, CO₂</li>
+        </ul>
+
+        <h4>Blood Vessels</h4>
+        <ul>
+          <li><strong>Arteries:</strong> Carry oxygenated blood away from heart (except pulmonary artery). Thick, elastic walls.</li>
+          <li><strong>Veins:</strong> Carry deoxygenated blood to heart (except pulmonary vein). Have valves.</li>
+          <li><strong>Capillaries:</strong> Tiny vessels for exchange of materials with tissues. One cell thick.</li>
+        </ul>
+
+        <h4>Lymphatic System</h4>
+        <p>The lymphatic system collects excess fluid from tissues and returns it to the bloodstream via lymph vessels and lymph nodes.</p>
+
+        <h4>Transportation in Plants</h4>
+        <ul>
+          <li><strong>Xylem:</strong> Transports water and minerals from roots to leaves (upward). Process = <strong>transpiration pull</strong>.</li>
+          <li><strong>Phloem:</strong> Transports food (glucose) from leaves to all parts (both directions). Process = <strong>translocation</strong>.</li>
+        </ul>
+
+        <h4>Transpiration</h4>
+        <p>Loss of water as water vapour through stomata. Creates a pull (suction force) that helps draw water upward through xylem — called <strong>transpiration pull</strong>.</p>
+
+        <div class="reference-content highlight-box" style="border-color: var(--red); background: rgba(239,68,68,0.05);">
+          <div class="highlight-box-title">📚 Reference Book Concepts (Advanced)</div>
+          <ul>
+            <li><strong>Blood Pressure:</strong> Measured using a <em>sphygmomanometer</em>. Normal systolic pressure is ~120 mm of Hg and diastolic is ~80 mm of Hg.</li>
+            <li><strong>Lymph (Tissue Fluid):</strong> Similar to blood plasma but colourless and contains less protein. It carries digested and absorbed fat from the intestine and drains excess fluid from extracellular space.</li>
+          </ul>
+        </div>
+
+        <div class="labelled-image">
+          <img src="assets/heart.png" alt="Human Heart 3D Render" />
+          <div class="label-pin" style="top:20%; left:60%;"><div class="pin-dot" style="background:#ef4444;"></div><div class="pin-text">Aorta</div></div>
+          <div class="label-pin" style="top:25%; left:40%;"><div class="pin-dot" style="background:#3b82f6;"></div><div class="pin-text">Superior Vena Cava</div></div>
+          <div class="label-pin" style="top:45%; left:35%;"><div class="pin-dot"></div><div class="pin-text">Right Atrium</div></div>
+          <div class="label-pin" style="top:70%; left:40%;"><div class="pin-dot"></div><div class="pin-text">Right Ventricle</div></div>
+          <div class="label-pin" style="top:45%; left:70%;"><div class="pin-dot"></div><div class="pin-text">Left Atrium</div></div>
+          <div class="label-pin" style="top:70%; left:65%;"><div class="pin-dot"></div><div class="pin-text">Left Ventricle</div></div>
+        </div>
+
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/_0sI3n4n_P0" title="Double Circulation Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div id="sim-heart" class="simulator-container"></div>
+
+        <div class="exam-tip">
+          <div class="exam-tip-label">⭐ Board Exam Tip</div>
+          <p>Differentiate between arteries and veins in a table. The pulmonary artery/vein exception (carrying de-/oxygenated blood opposite to norm) is a very popular trap question!</p>
+        </div>
+
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2024)</div>
+          <p>What is double circulation? Why is it necessary in humans? [3 marks]</p>
+        </div>
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2023)</div>
+          <p>Differentiate between xylem and phloem. [2 marks]</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. EXCRETION -->
+    <div class="topic-section" id="excretion">
+      <div class="topic-header">
+        <div class="topic-number">04</div>
+        <h2 class="topic-title">Excretion</h2>
+      </div>
+      <div class="topic-body">
+        <div class="definition">
+          <strong>Excretion:</strong> The process of removal of metabolic waste products from the body.
+        </div>
+
+        <h4>Human Excretory System</h4>
+        <p>The <strong>kidneys</strong> are the primary excretory organs. They filter blood and produce urine.</p>
+        <ul>
+          <li><strong>Kidneys (2):</strong> Filter ~180 L of blood per day; produce 1.5 L of urine</li>
+          <li><strong>Ureters:</strong> Carry urine from kidneys to urinary bladder</li>
+          <li><strong>Urinary Bladder:</strong> Stores urine</li>
+          <li><strong>Urethra:</strong> Urine is expelled from the body</li>
+        </ul>
+
+        <h4>Nephron — Structural Unit of Kidney</h4>
+        <p>Each kidney contains about <strong>1 million nephrons</strong>.</p>
+        <ol>
+          <li><strong>Glomerulus:</strong> Cluster of capillaries inside Bowman's capsule; filtration occurs here</li>
+          <li><strong>Bowman's Capsule:</strong> Cup-shaped structure around glomerulus — collects filtrate</li>
+          <li><strong>Tubule (PCT, Loop of Henle, DCT):</strong> Selective reabsorption of useful substances (glucose, water, salts)</li>
+          <li><strong>Collecting Duct:</strong> Final concentration of urine; drains into renal pelvis</li>
+        </ol>
+
+        <div class="highlight-box">
+          <div class="highlight-box-title">🔵 Urine Composition</div>
+          <ul>
+            <li>Water (~95%), Urea, Uric acid, Creatinine, Salts</li>
+            <li>No glucose or proteins in normal urine (if present → disease)</li>
+          </ul>
+        </div>
+
+        <h4>Dialysis</h4>
+        <p>When kidneys fail, an <strong>artificial kidney (dialysis machine)</strong> is used to filter blood. Blood is passed through a machine with a semi-permeable membrane that removes urea and other waste.</p>
+
+        <h4>Excretion in Plants</h4>
+        <ul>
+          <li>CO₂ and O₂ are released through stomata and lenticels</li>
+          <li>Excess water lost through transpiration</li>
+          <li>Waste stored in <strong>vacuoles, old xylem, leaves</strong> (shed when leaves fall)</li>
+          <li>Some plants excrete waste into the soil (e.g., tannins, resins)</li>
+        </ul>
+
+        <div class="reference-content highlight-box" style="border-color: var(--green); background: rgba(16,185,129,0.05);">
+          <div class="highlight-box-title">📚 Reference Book Concepts (Advanced)</div>
+          <ul>
+            <li><strong>Hemodialysis Principle:</strong> The dialysing fluid has the same osmotic pressure as blood, except it is devoid of nitrogenous wastes, allowing wastes to diffuse out.</li>
+            <li><strong>Glomerular Filtration Rate (GFR):</strong> In a healthy adult, the initial filtrate in the kidneys is about 180 Litres daily, but most is reabsorbed!</li>
+          </ul>
+        </div>
+
+        <div class="video-container">
+          <iframe src="https://www.youtube.com/embed/vNvZaGcLzEo" title="Excretory System Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+
+        <div id="sim-excretion" class="simulator-container"></div>
+
+        <div class="exam-tip">
+          <div class="exam-tip-label">⭐ Board Exam Tip</div>
+          <p>Draw and label the nephron diagram. Know the steps of urine formation: Filtration → Reabsorption → Secretion → Concentration.</p>
+        </div>
+
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2024)</div>
+          <p>Draw a labelled diagram of the human excretory system. State the role of kidneys. [5 marks]</p>
+        </div>
+        <div class="pyq-box">
+          <div class="pyq-label">📝 PYQ (2022)</div>
+          <p>What is a nephron? Describe the structure and function of a nephron. [5 marks]</p>
+        </div>
+
+        <!-- Quick Summary -->
+        <div class="highlight-box gold" style="margin-top:2rem">
+          <div class="highlight-box-title">📌 Quick Revision — Life Processes</div>
+          <ul>
+            <li><strong>Nutrition:</strong> Autotrophic (Photosynthesis) | Heterotrophic (Holozoic, Saprotrophic, Parasitic)</li>
+            <li><strong>Respiration:</strong> Aerobic (O₂, more ATP) | Anaerobic (no O₂, less ATP)</li>
+            <li><strong>Transportation:</strong> Heart (double circulation) | Xylem (water) | Phloem (food)</li>
+            <li><strong>Excretion:</strong> Kidney → Nephron → Filtration → Urine</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:3rem">
+      <a href="quiz.html?chapter=life" class="btn btn-primary" style="font-size:1.1rem;padding:16px 36px">
+        🎯 Take Life Processes Quiz
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">⚗️ Science<span class="brand-accent">X</span></span>
+        <p>CBSE Class 10 Science Learning Portal</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="life-processes.html">Life Processes</a>
+        <a href="chemical-reactions.html">Chemical Reactions</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="life-diagrams.js"></script>
+  <script src="simulations.js"></script>
+</body>
+</html>

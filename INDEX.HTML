@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScienceX – CBSE Class 10 Science Learning Portal</title>
+  <meta name="description" content="Master CBSE Class 10 Science with interactive lessons on Life Processes and Chemical Reactions. Designed for board exam success." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">⚗️</div>
+        <span class="brand-text">Science<span class="brand-accent">X</span></span>
+        <span class="brand-badge">CBSE 10</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="life-processes.html" class="nav-link">Life Processes</a>
+        <a href="chemical-reactions.html" class="nav-link">Chemical Reactions</a>
+        <a href="quiz.html" class="nav-link">Practice Quiz</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        CBSE Board Exam Oriented
+      </div>
+      <h1 class="hero-title">
+        Master <span class="gradient-text">Class 10</span><br />Science Like a Pro
+      </h1>
+      <p class="hero-subtitle">
+        Interactive lessons, NCERT-aligned content, and exam-ready practice for
+        <strong>Life Processes</strong> and <strong>Chemical Reactions & Equations</strong>.
+      </p>
+      <div class="hero-actions">
+        <a href="life-processes.html" class="btn btn-primary" id="startLearningBtn">
+          <span>Start Learning</span>
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="quiz.html" class="btn btn-secondary" id="practiceQuizBtn">
+          <span>🎯 Practice Quiz</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">2</div>
+          <div class="stat-label">Chapters</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Concepts</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">100+</div>
+          <div class="stat-label">Quiz Questions</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card hero-card-bio">
+        <div class="hcard-icon">🌿</div>
+        <div class="hcard-content">
+          <div class="hcard-title">Photosynthesis</div>
+          <div class="hcard-formula">6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</div>
+        </div>
+      </div>
+      <div class="hero-card hero-card-chem">
+        <div class="hcard-icon">⚗️</div>
+        <div class="hcard-content">
+          <div class="hcard-title">Combination Reaction</div>
+          <div class="hcard-formula">2Mg + O₂ → 2MgO</div>
+        </div>
+      </div>
+      <div class="hero-card hero-card-tip">
+        <div class="hcard-icon">💡</div>
+        <div class="hcard-content">
+          <div class="hcard-title">Board Tip</div>
+          <div class="hcard-formula">Balanced equations = full marks!</div>
+        </div>
+      </div>
+      <div class="hero-atom-visual">
+        <div class="atom-nucleus"></div>
+        <div class="atom-orbit orbit-1"><div class="electron"></div></div>
+        <div class="atom-orbit orbit-2"><div class="electron"></div></div>
+        <div class="atom-orbit orbit-3"><div class="electron"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapters Section -->
+  <section class="chapters-section" id="chapters">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">📚 NCERT Chapters</div>
+        <h2 class="section-title">Choose Your Chapter</h2>
+        <p class="section-subtitle">CBSE-oriented content with detailed explanations, diagrams, and previous year questions</p>
+      </div>
+      <div class="chapters-grid">
+        <!-- Chapter 1 -->
+        <a href="life-processes.html" class="chapter-card" id="chapterLifeProcesses">
+          <div class="chapter-card-bg" style="--card-color: #10b981; --card-color-2: #06b6d4;"></div>
+          <div class="chapter-number">Chapter 06</div>
+          <div class="chapter-emoji">🧬</div>
+          <h3 class="chapter-name">Life Processes</h3>
+          <p class="chapter-desc">Nutrition, Respiration, Transportation, Excretion — master all life sustaining processes.</p>
+          <div class="chapter-topics">
+            <span class="topic-tag">Nutrition</span>
+            <span class="topic-tag">Respiration</span>
+            <span class="topic-tag">Circulation</span>
+            <span class="topic-tag">Excretion</span>
+          </div>
+          <div class="chapter-meta">
+            <span class="meta-item">📖 4 Major Topics</span>
+            <span class="meta-item">🎯 High Weightage</span>
+          </div>
+          <div class="chapter-arrow">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+
+        <!-- Chapter 2 -->
+        <a href="chemical-reactions.html" class="chapter-card" id="chapterChemicalReactions">
+          <div class="chapter-card-bg" style="--card-color: #f59e0b; --card-color-2: #ef4444;"></div>
+          <div class="chapter-number">Chapter 01</div>
+          <div class="chapter-emoji">⚗️</div>
+          <h3 class="chapter-name">Chemical Reactions & Equations</h3>
+          <p class="chapter-desc">Types of reactions, balancing equations, oxidation & reduction — exam-ready coverage.</p>
+          <div class="chapter-topics">
+            <span class="topic-tag">Combination</span>
+            <span class="topic-tag">Decomposition</span>
+            <span class="topic-tag">Redox</span>
+            <span class="topic-tag">Corrosion</span>
+          </div>
+          <div class="chapter-meta">
+            <span class="meta-item">📖 6 Reaction Types</span>
+            <span class="meta-item">🎯 High Weightage</span>
+          </div>
+          <div class="chapter-arrow">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section" id="features">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">✨ Why ScienceX</div>
+        <h2 class="section-title">Built for CBSE Board Success</h2>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" id="featureNcert">
+          <div class="feature-icon">📚</div>
+          <h3>NCERT Aligned</h3>
+          <p>Every concept mapped directly to NCERT textbook — no gaps, no confusion.</p>
+        </div>
+        <div class="feature-card" id="featurePyq">
+          <div class="feature-icon">📝</div>
+          <h3>Previous Year Questions</h3>
+          <p>Practice with actual CBSE board questions from past 5 years with answer hints.</p>
+        </div>
+        <div class="feature-card" id="featureQuiz">
+          <div class="feature-icon">🎯</div>
+          <h3>Smart Quiz Engine</h3>
+          <p>MCQs, short answers, and assertion-reason questions as per the new CBSE pattern.</p>
+        </div>
+        <div class="feature-card" id="featureFormulas">
+          <div class="feature-icon">⚗️</div>
+          <h3>Chemical Equations</h3>
+          <p>All important chemical equations with balancing steps and memory tips.</p>
+        </div>
+        <div class="feature-card" id="featureDiagrams">
+          <div class="feature-icon">🔬</div>
+          <h3>Diagrams & Flowcharts</h3>
+          <p>Visual learning with labeled diagrams and process flowcharts for clarity.</p>
+        </div>
+        <div class="feature-card" id="featureTips">
+          <div class="feature-icon">💡</div>
+          <h3>Exam Tips & Tricks</h3>
+          <p>Memory aids, mnemonics, and board exam writing strategies for full marks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Reference -->
+  <section class="quickref-section" id="quickref">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-tag">⚡ Quick Reference</div>
+        <h2 class="section-title">Important Equations at a Glance</h2>
+      </div>
+      <div class="equations-grid">
+        <div class="equation-card" id="eqPhotosynthesis">
+          <div class="eq-topic">Life Processes – Photosynthesis</div>
+          <div class="eq-formula">6CO₂ + 6H₂O <span class="eq-arrow">→</span> C₆H₁₂O₆ + 6O₂</div>
+          <div class="eq-note">☀️ Sunlight + Chlorophyll required</div>
+        </div>
+        <div class="equation-card" id="eqRespiration">
+          <div class="eq-topic">Aerobic Respiration</div>
+          <div class="eq-formula">C₆H₁₂O₆ + 6O₂ <span class="eq-arrow">→</span> 6CO₂ + 6H₂O + Energy</div>
+          <div class="eq-note">🔋 36-38 ATP molecules produced</div>
+        </div>
+        <div class="equation-card" id="eqMg">
+          <div class="eq-topic">Combination Reaction</div>
+          <div class="eq-formula">2Mg + O₂ <span class="eq-arrow">→</span> 2MgO</div>
+          <div class="eq-note">✨ Magnesium burns with bright white light</div>
+        </div>
+        <div class="equation-card" id="eqDecomposition">
+          <div class="eq-topic">Decomposition Reaction</div>
+          <div class="eq-formula">2PbO <span class="eq-arrow">→</span> 2Pb + O₂ ↑</div>
+          <div class="eq-note">🔥 Heat breaks down lead oxide</div>
+        </div>
+        <div class="equation-card" id="eqDisplacement">
+          <div class="eq-topic">Displacement Reaction</div>
+          <div class="eq-formula">Zn + CuSO₄ <span class="eq-arrow">→</span> ZnSO₄ + Cu</div>
+          <div class="eq-note">⚡ More reactive metal displaces less reactive</div>
+        </div>
+        <div class="equation-card" id="eqNeutralization">
+          <div class="eq-topic">Neutralization (Double Displacement)</div>
+          <div class="eq-formula">NaOH + HCl <span class="eq-arrow">→</span> NaCl + H₂O</div>
+          <div class="eq-note">🧪 Acid + Base → Salt + Water</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section" id="ctaSection">
+    <div class="cta-bg">
+      <div class="cta-orb"></div>
+    </div>
+    <div class="cta-content">
+      <div class="cta-icon">🚀</div>
+      <h2>Ready to Ace Your Board Exam?</h2>
+      <p>Start with any chapter and test your knowledge with our CBSE-pattern quiz!</p>
+      <div class="cta-buttons">
+        <a href="life-processes.html" class="btn btn-primary" id="ctaLifeBtn">🧬 Life Processes</a>
+        <a href="chemical-reactions.html" class="btn btn-outline" id="ctaChemBtn">⚗️ Chemical Reactions</a>
+        <a href="quiz.html" class="btn btn-gold" id="ctaQuizBtn">🎯 Take Quiz</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">⚗️ Science<span class="brand-accent">X</span></span>
+        <p>CBSE Class 10 Science Learning Portal</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="life-processes.html">Life Processes</a>
+        <a href="chemical-reactions.html">Chemical Reactions</a>
+        <a href="quiz.html">Quiz</a>
+      </div>
+      <div class="footer-note">
+        <p>📚 Based on NCERT Class 10 Science Textbook</p>
+        <p>© 2025 ScienceX – For Educational Purposes</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

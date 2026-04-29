@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Quiz – CBSE Class 10 Science | ScienceX</title>
+  <meta name="description" content="Practice CBSE Class 10 Science MCQs for Life Processes and Chemical Reactions. Board exam pattern questions with instant feedback." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand">
+        <div class="brand-icon">⚗️</div>
+        <span class="brand-text">Science<span class="brand-accent">X</span></span>
+        <span class="brand-badge">CBSE 10</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="life-processes.html" class="nav-link">Life Processes</a>
+        <a href="chemical-reactions.html" class="nav-link">Chemical Reactions</a>
+        <a href="quiz.html" class="nav-link active">Practice Quiz</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="hero-bg">
+    <div class="hero-orb hero-orb-1" style="background:var(--purple)"></div>
+    <div class="hero-orb hero-orb-2" style="background:var(--blue)"></div>
+  </div>
+
+  <div class="quiz-hero">
+    <div class="chapter-hero-badge" style="background:rgba(139,92,246,0.1);border-color:rgba(139,92,246,0.3);color:var(--purple)">🎯 CBSE Board Pattern Quiz</div>
+    <h1 class="chapter-page-title">Practice Quiz</h1>
+    <p class="chapter-page-subtitle">MCQs based on CBSE board exam pattern. Instant feedback after each answer.</p>
+    <div class="topics-nav">
+      <button class="topic-nav-btn active" id="filterAll" onclick="filterQuiz('all')">📚 All Questions</button>
+      <button class="topic-nav-btn" id="filterLife" onclick="filterQuiz('life')">🧬 Life Processes</button>
+      <button class="topic-nav-btn" id="filterChem" onclick="filterQuiz('chem')">⚗️ Chemical Reactions</button>
+    </div>
+  </div>
+
+  <div class="quiz-container">
+    <div class="quiz-progress">
+      <div style="font-size:0.9rem;color:var(--text);font-weight:600">Question <span id="qCurrent">1</span> of <span id="qTotal">20</span></div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:5%"></div></div>
+      <div class="progress-text">Score: <span id="scoreDisplay">0</span></div>
+    </div>
+
+    <div class="quiz-card" id="quizCard">
+      <div class="quiz-chapter-tag" id="questionChapterTag"></div>
+      <div class="quiz-question" id="questionText"></div>
+      <div class="quiz-options" id="questionOptions"></div>
+      <div class="quiz-feedback" id="quizFeedback"></div>
+      <div class="quiz-nav">
+        <button class="btn btn-secondary" id="prevBtn" onclick="prevQuestion()" style="opacity:0.4;pointer-events:none">← Prev</button>
+        <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" style="display:none">Next →</button>
+        <button class="btn btn-gold" id="submitBtn" onclick="submitQuiz()" style="display:none">Submit Quiz 🎉</button>
+      </div>
+    </div>
+
+    <div class="quiz-score-display" id="scoreDisplay2">
+      <div style="font-size:3rem;margin-bottom:1rem">🎓</div>
+      <div class="score-number" id="finalScore">0/20</div>
+      <div class="score-label">Questions Correct</div>
+      <div class="score-message" id="scoreMessage"></div>
+      <div style="margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-primary" onclick="restartQuiz()">🔄 Restart Quiz</button>
+        <a href="life-processes.html" class="btn btn-secondary">📖 Revise Chapter</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">⚗️ Science<span class="brand-accent">X</span></span>
+        <p>CBSE Class 10 Science</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="life-processes.html">Life Processes</a>
+        <a href="chemical-reactions.html">Chemical Reactions</a>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
